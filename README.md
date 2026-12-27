@@ -13,7 +13,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/%D0%9B%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-MIT-0D663F?style=for-the-badge" alt="Лицензия MIT"></a>
 </p>
 
-<p align="center">ITU HACKATHON-2026, FINTECH CASE Банка ЦентрКредит. Сайт открывается в браузере, установка не нужна. Демо-видео приложено к заявке файлом <code>Fraud-Twin-demo.mp4</code>.</p>
+<p align="center"> FINTECH CASE  Сайт открывается в браузере, установка не нужна. Демо-видео приложено к заявке файлом <code>Fraud-Twin-demo.mp4</code>.</p>
 
 <table>
   <tr>
